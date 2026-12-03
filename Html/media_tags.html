@@ -1,52 +1,161 @@
 
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Multimedia Webpage</title>
+    <title>Multimedia Gallery</title>
 </head>
-
 <body>
 
-    <h1 align="center">Image with Absolute Path</h1>
+    <header>
+        <h1 align="center">Multimedia & Entertainment Gallery</h1>
+        <p align="center">Enjoy Music, Videos and Explore Locations</p>
+    </header>
+
     <hr>
 
-    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqaFZC416lW5X5mLMc4WqvfNurEzwo5qCQU7-KHsY7QA&amp;s=10"
-        height="350" width="450" alt="Varanasi Image">
+    <nav align="center">
+        <a href="#music">Music</a> |
+        <a href="#videos">Videos</a> |
+        <a href="#youtube">YouTube</a> |
+        <a href="#maps">Google Maps</a>
+    </nav>
 
-
-    <h1 align="center">Image with Relative Path</h1>
     <hr>
 
-    <img src="./babuu varanasi.jpeg" height="350" width="450"
-        style="border: 4px solid black; border-radius: 10px 50px; box-shadow: 5px 5px 5px black;"
-        alt="Varanasi Image">
+    <!-- Section 1: Image and Audio -->
 
+    <section id="music">
 
-    <h1 align="center">Audio Tag</h1>
+        <h2 align="center">Music Gallery</h2>
+
+        <div align="center">
+
+            <img src="https://i.ytimg.com/vi/8LXvQBACCCE/maxresdefault.jpg"
+                 width="350" height="200"
+                 alt="Sada Siva Song Image">
+
+            <h3>Sada Siva</h3>
+
+            <audio controls>
+                <source src="./Sada Siva-SenSongsMp3.Co.mp3"
+                        type="audio/mpeg">
+            </audio>
+
+            <br><br>
+
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxXJYOMZJIvvLWR95gtfWMbOjgspsJlLVlDaVEf03vkj1Y3kbRd7HsQd_b&amp;s=10"
+                 width="350" height="200"
+                 alt="Aaya Sher Song Image">
+
+            <h3>Aaya Sher</h3>
+
+            <audio controls>
+                <source src="./HTML_Aaya Sher.mp3"
+                        type="audio/mpeg">
+            </audio>
+
+        </div>
+
+    </section>
+
     <hr>
 
-    <audio src="./Sada Siva-SenSongsMp3.Co.mp3"
-        controls autoplay muted>
-    </audio>
+    <!-- Section 2: HTML Video -->
 
+    <section id="videos">
 
-    <h1 align="center">Iframe Tag with YouTube Video</h1>
+        <h2 align="center">Video Gallery</h2>
+
+        <div align="center">
+
+            <h3>Sweetly Curious - Instagram Reel</h3>
+
+            <video width="350" height="500" controls>
+                <source src="./Insta_Saver_@bysweetlycurious_reel_DgEr13bRug6_video_1.mp4"
+                        type="video/mp4">
+            </video>
+
+        </div>
+
+    </section>
+
     <hr>
 
-    <iframe src="https://www.youtube.com/embed/VIOgcYhUMYg"
-        height="350" width="600"
-        frameborder="0" allowfullscreen>
-    </iframe>
+    <!-- Section 3: YouTube Videos -->
 
-<h1 align="center">Iframe Tag with Website</h1>
-<hr>
+    <section id="youtube">
 
-<iframe src="https://www.openstreetmap.org/export/embed.html"
-        height="650"
-        width="800"
-        frameborder="1">
-</iframe>
+        <h2 align="center">YouTube Video Gallery</h2>
+
+        <div align="center">
+
+            <h3>YouTube Video 1</h3>
+
+            <iframe
+                src="https://www.youtube.com/embed/VIOgcYhUMYg"
+                width="560"
+                height="315"
+                title="YouTube Video 1"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+
+            <br><br>
+
+            <h3>YouTube Video 2</h3>
+
+            <iframe
+                src="https://www.youtube.com/embed/q7Vd-sF3rB0"
+                width="560"
+                height="315"
+                title="YouTube Video 2"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+
+        </div>
+
+    </section>
+
+    <hr>
+
+    <!-- Section 4: Google Maps -->
+
+    <section id="maps">
+
+        <h2 align="center">Explore Andhra Pradesh</h2>
+
+        <div align="center">
+
+            <h3>Tirumala Venkateswara Temple</h3>
+
+            <p>Tirumala, Tirupati, Andhra Pradesh, India</p>
+
+            <iframe
+                src="https://maps.google.com/maps?q=Tirumala%20Venkateswara%20Temple%20Andhra%20Pradesh&t=&z=15&output=embed"
+                width="700"
+                height="450"
+                title="Tirumala Temple Location"
+                allowfullscreen>
+            </iframe>
+
+        </div>
+
+    </section>
+
+    <hr>
+
+    <footer align="center">
+
+        <p>Multimedia & Entertainment Gallery</p>
+
+        <p>HCL .NET Full Stack Training - Task 4</p>
+
+        <p>Copyright &copy; 2026. All Rights Reserved.</p>
+
+    </footer>
+
+</body>
 </html>
