@@ -1,0 +1,155 @@
+
+/* Body Styling */
+
+body {
+    background: linear-gradient(to right, #dbeafe, #eff6ff);
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 30px;
+}
+
+/* Heading */
+
+h2 {
+    color: #1e3a8a;
+    font-size: 32px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* Horizontal Line */
+
+hr {
+    border: 2px solid #2563eb;
+    width: 80%;
+    border-radius: 5px;
+}
+
+/* Form Styling */
+
+form {
+    background-color: white;
+    width: 85%;
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0px 5px 20px #b0c4de;
+}
+
+/* Fieldset Styling */
+
+fieldset {
+    border: 2px solid #93c5fd;
+    border-radius: 10px;
+    padding: 25px;
+    background-color: #f8faff;
+}
+
+/* Legend Styling */
+
+legend {
+    background-color: #2563eb;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* Label Styling */
+
+label {
+    color: #1e293b;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* Input Fields */
+
+input[type="text"],
+input[type="tel"],
+input[type="email"],
+input[type="password"],
+input[type="date"],
+textarea,
+select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: 1px solid #94a3b8;
+    border-radius: 7px;
+    font-size: 15px;
+    background-color: white;
+    box-sizing: border-box;
+}
+
+/* Input Focus Effect */
+
+input:focus,
+textarea:focus,
+select:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0px 0px 6px #93c5fd;
+}
+
+/* Address Styling */
+
+textarea {
+    resize: vertical;
+}
+
+/* Radio Buttons and Checkboxes */
+
+input[type="radio"],
+input[type="checkbox"] {
+    accent-color: #2563eb;
+    width: 17px;
+    height: 17px;
+    cursor: pointer;
+}
+
+/* Technical Skills Heading */
+
+h3 {
+    color: #1e40af;
+    font-size: 20px;
+}
+
+/* Buttons */
+
+button {
+    padding: 12px 30px;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-right: 10px;
+    transition: 0.3s;
+}
+
+/* Register Button */
+
+button[type="submit"] {
+    background-color: #2563eb;
+    color: white;
+}
+
+button[type="submit"]:hover {
+    background-color: #1e3a8a;
+    transform: scale(1.05);
+}
+
+/* Reset Button */
+
+button[type="reset"] {
+    background-color: #ef4444;
+    color: white;
+}
+
+button[type="reset"]:hover {
+    background-color: #b91c1c;
+    transform: scale(1.05);
+}
