@@ -1,0 +1,349 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Software Training Academy</title>
+
+    <style>
+
+        /* Universal Selector */
+        * {
+            font-family: Arial, sans-serif;
+            box-sizing: border-box;
+        }
+
+        /* Element Selector */
+        p {
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        /* ID Selector */
+        #heading {
+            background-color: darkgreen;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Class Selector */
+        .section {
+            background-color: white;
+            padding: 20px;
+            margin: 20px;
+            border: 1px solid lightgray;
+            border-radius: 10px;
+        }
+
+        /* Grouping Selector */
+        h1, p {
+            letter-spacing: 1px;
+        }
+
+        /* Descendant Selector */
+        div p {
+            color: darkslategray;
+        }
+
+        /* Child Selector */
+        div > p {
+            font-style: italic;
+        }
+
+        /* Adjacent Sibling Selector */
+        h2 + p {
+            font-weight: bold;
+        }
+
+        /* General Sibling Selector */
+        h2 ~ p {
+            background-color: honeydew;
+            padding: 10px;
+        }
+
+        /* Attribute Selector */
+        input[type="text"] {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid green;
+            border-radius: 5px;
+        }
+
+        /* Pseudo-class Selectors */
+
+        button:hover {
+            background-color: orange;
+            color: black;
+        }
+
+        input:focus {
+            background-color: lightyellow;
+            outline: 2px solid green;
+        }
+
+        li:first-child {
+            color: darkgreen;
+            font-weight: bold;
+        }
+
+        li:last-child {
+            color: darkred;
+            font-style: italic;
+        }
+
+        li:nth-child(even) {
+            background-color: lightgreen;
+        }
+
+        /* Pseudo-elements */
+
+        .description::first-letter {
+            font-size: 35px;
+            color: darkgreen;
+            font-weight: bold;
+        }
+
+        .description::first-line {
+            color: darkblue;
+        }
+
+        .title::before {
+            content: "➤ ";
+            color: green;
+        }
+
+        .required::after {
+            content: " *";
+            color: red;
+        }
+
+        /* Additional Styling */
+
+        body {
+            background-color: #f0f4f2;
+            margin: 0;
+        }
+
+        h2 {
+            color: darkgreen;
+        }
+
+        li {
+            padding: 12px;
+        }
+
+        input[type="email"], select {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid gray;
+            border-radius: 5px;
+        }
+
+        button {
+            background-color: darkgreen;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        a {
+            color: darkblue;
+            text-decoration: none;
+        }
+
+        a:hover {
+            color: green;
+            text-decoration: underline;
+        }
+
+        footer {
+            background-color: darkgreen;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1 id="heading">Software Training Academy</h1>
+
+    <!-- Course Description -->
+
+    <div class="section">
+
+        <h2 class="title">About Our Academy</h2>
+
+        <p class="description">
+            Welcome to Software Training Academy. We provide
+            programming courses for students who want to build
+            their careers in the software industry.
+            Our courses focus on practical learning and
+            real-world project development.
+        </p>
+
+        <p>
+            Learn programming from basic to advanced levels.
+        </p>
+
+        <article>
+            <p>
+                Every course includes practical exercises
+                and coding assignments.
+            </p>
+        </article>
+
+        <p>
+            Students can improve their technical and
+            problem-solving skills.
+        </p>
+
+    </div>
+
+    <!-- Course List -->
+
+    <div class="section">
+
+        <h2 class="title">Available Courses</h2>
+
+        <ol>
+            <li>Frontend Web Development</li>
+            <li>C# Programming</li>
+            <li>ASP.NET Core Development</li>
+            <li>Java Full Stack Development</li>
+            <li>Python Programming</li>
+            <li>SQL Server and Database Management</li>
+            <li>Data Structures and Algorithms</li>
+        </ol>
+
+    </div>
+
+    <!-- Student Details -->
+
+    <div class="section">
+
+        <h2 class="title">Student Details</h2>
+
+        <p>Name: Battu Rama Rao</p>
+
+        <p>Qualification: B.Tech</p>
+
+        <p>Department: Information Technology</p>
+
+        <p>Academic Year: Final Year</p>
+
+        <p>Preferred Course: .NET Full Stack Development</p>
+
+    </div>
+
+    <!-- Registration Form -->
+
+    <div class="section">
+
+        <h2 class="title">Course Registration</h2>
+
+        <form>
+
+            <label for="name" class="required">Full Name</label>
+            <br><br>
+
+            <input type="text" id="name"
+                   placeholder="Enter your full name" required>
+
+            <br><br>
+
+            <label for="college" class="required">College Name</label>
+            <br><br>
+
+            <input type="text" id="college"
+                   placeholder="Enter your college name" required>
+
+            <br><br>
+
+            <label for="email" class="required">Email Address</label>
+            <br><br>
+
+            <input type="email" id="email"
+                   placeholder="Enter your email address" required>
+
+            <br><br>
+
+            <label for="course" class="required">Choose Course</label>
+            <br><br>
+
+            <select id="course" required>
+                <option value="">Select Course</option>
+                <option>Frontend Development</option>
+                <option>C# Programming</option>
+                <option>ASP.NET Core</option>
+                <option>Java Full Stack</option>
+                <option>Python Programming</option>
+                <option>SQL Server</option>
+            </select>
+
+            <br><br>
+
+            <label for="mode">Learning Mode</label>
+            <br><br>
+
+            <select id="mode">
+                <option>Online</option>
+                <option>Offline</option>
+            </select>
+
+            <br><br>
+
+            <button type="submit">Register Now</button>
+
+            <button type="reset">Clear Form</button>
+
+        </form>
+
+    </div>
+
+    <!-- Learning Resources -->
+
+    <div class="section">
+
+        <h2 class="title">Useful Learning Resources</h2>
+
+        <ul>
+            <li>
+                <a href="https://www.w3schools.com/" target="_blank">
+                    W3Schools
+                </a>
+            </li>
+
+            <li>
+                <a href="https://learn.microsoft.com/" target="_blank">
+                    Microsoft Learn
+                </a>
+            </li>
+
+            <li>
+                <a href="https://www.geeksforgeeks.org/" target="_blank">
+                    GeeksforGeeks
+                </a>
+            </li>
+
+            <li>
+                <a href="https://www.freecodecamp.org/" target="_blank">
+                    freeCodeCamp
+                </a>
+            </li>
+        </ul>
+
+    </div>
+
+    <footer>
+        &copy; 2026 Software Training Academy
+    </footer>
+
+</body>
+</html>
