@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Login Page</title>
+</head>
+<body>
+
+    <h1>Login Page</h1>
+
+    <label>Username:</label>
+    <input type="text" id="username">
+
+    <br><br>
+
+    <label>Password:</label>
+    <input type="password" id="password">
+
+    <br><br>
+
+    <button type="button" onclick="login()">Login</button>
+
+    <p>Don't have an account?</p>
+
+<button onclick="window.location.href='registration.html'">
+    Register
+</button>
+
+    <script>
+
+        function login() {
+
+            let username = document.getElementById("username").value;
+            let password = document.getElementById("password").value;
+
+            let storedUsername = localStorage.getItem("username");
+            let storedPassword = localStorage.getItem("password");
+
+            console.log("Entered Username:", username);
+            console.log("Entered Password:", password);
+
+            console.log("Stored Username:", storedUsername);
+            console.log("Stored Password:", storedPassword);
+
+            if (username === storedUsername &&
+    password === storedPassword &&
+    username !== "" && password !== "") {
+
+    console.log("Login Successful");
+
+    alert("Login Successful!");
+
+    window.location.href = "home.html";
+
+} else {
+
+    alert("Invalid Username or Password!");
+
+}
+        }
+
+    </script>
+
+</body>
+</html>

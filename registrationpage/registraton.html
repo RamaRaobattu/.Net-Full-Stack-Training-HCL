@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Registration Page</title>
+</head>
+<body>
+
+    <h1>Registration Page</h1>
+
+    <label>Username:</label>
+    <input type="text" id="username">
+
+    <br><br>
+
+    <label>Password:</label>
+    <input type="password" id="password">
+
+    <br><br>
+
+    <button type="button" onclick="register()">Register</button>
+
+    <p>Already have an account?
+        <a href="./login.html">Login</a>
+    </p>
+
+    <script>
+
+        function register() {
+
+            let username = document.getElementById("username").value;
+            let password = document.getElementById("password").value;
+
+            let storedUsername = localStorage.getItem("username");
+
+            if (username === "" || password === "") {
+
+                alert("Please enter all details");
+
+            } else if (username === storedUsername) {
+
+                alert("User already exists!");
+
+                console.log("User already exists:", username);
+
+            } else {
+
+                localStorage.setItem("username", username);
+                localStorage.setItem("password", password);
+
+                console.log("Username:", username);
+                console.log("Password:", password);
+                console.log("Registration Successful");
+
+                alert("Registration Successful!");
+
+                window.location.href = "login.html";
+            }
+        }
+
+    </script>
+
+</body>
+</html>
