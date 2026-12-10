@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skills Search</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-top: 40px;
+        }
+
+        input {
+            padding: 8px 12px;
+            font-size: 16px;
+            width: 250px;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        #skills {
+            list-style-type: none;
+            padding: 0;
+            width: 250px;
+        }
+
+        #skills li {
+            border: 1px solid #333;
+            padding: 10px;
+            margin-bottom: 5px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Technical Skills</h1>
+
+    <input type="text" id="search"
+           placeholder="Search for a skill"
+           oninput="searchSkills()">
+
+    <ul id="skills">
+        <li>1. Python</li>
+        <li>2. Java</li>
+        <li>3. SQL</li>
+        <li>4. .NET</li>
+        <li>5. HTML</li>
+        <li>6. CSS</li>
+        <li>7. JavaScript</li>
+        <li>8. C#</li>
+        <li>9. React</li>
+        <li>10. Angular</li>
+    </ul>
+
+    <script>
+        function searchSkills() {
+            let search = document.getElementById("search").value.toLowerCase();
+            let items = document.querySelectorAll("#skills li");
+
+            items.forEach((item) => {
+                // Remove the leading number and dot so searching "1" doesn't match "1. Python"
+                let skillName = item.textContent.replace(/^\d+\.\s*/, "").toLowerCase();
+
+                if (skillName.includes(search)) {
+                    item.hidden = false;
+                } else {
+                    item.hidden = true;
+                }
+            });
+        }
+    </script>
+
+</body>
+</html>
