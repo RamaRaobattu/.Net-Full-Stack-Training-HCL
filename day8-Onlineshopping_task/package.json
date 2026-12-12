@@ -1,0 +1,10 @@
+{
+    "name": "online-shopping",
+    "version": "1.0.0",
+    "description": "Online Shopping Management System using TypeScript",
+    "type": "commonjs",
+    "scripts": {
+        "build": "tsc",
+        "start": "node dist/main.js"
+    }
+}
