@@ -1,0 +1,67 @@
+<div class="container mt-4 mb-5">
+
+  <h2>Admin Dashboard</h2>
+
+  <p class="text-muted">Welcome, Admin!</p>
+
+  <div class="card bg-primary text-white p-4 mb-4 total-card">
+    <h5>Total Employees</h5>
+    <h1>{{ employees.length }}</h1>
+  </div>
+
+  <div class="d-flex justify-content-between align-items-center mb-3">
+
+    <h3>Employee List</h3>
+
+    <button class="btn btn-success">
+      Add Employee
+    </button>
+
+  </div>
+
+  <div class="table-responsive">
+
+    <table class="table table-bordered table-striped table-hover">
+
+      <thead class="table-dark">
+        <tr>
+          <th>ID</th>
+          <th>Name</th>
+          <th>Email</th>
+          <th>Department</th>
+          <th>Designation</th>
+          <th>Salary</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+
+      <tbody>
+
+        <tr *ngFor="let employee of employees">
+
+          <td>{{ employee.id }}</td>
+          <td>{{ employee.name }}</td>
+          <td>{{ employee.email }}</td>
+          <td>{{ employee.department }}</td>
+          <td>{{ employee.designation }}</td>
+          <td>₹{{ employee.salary }}</td>
+
+          <td>
+            <button class="btn btn-warning btn-sm me-2">
+              Edit
+            </button>
+
+            <button class="btn btn-danger btn-sm">
+              Delete
+            </button>
+          </td>
+
+        </tr>
+
+      </tbody>
+
+    </table>
+
+  </div>
+
+</div>

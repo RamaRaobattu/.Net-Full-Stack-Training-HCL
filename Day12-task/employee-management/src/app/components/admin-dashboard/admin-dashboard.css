@@ -1,0 +1,26 @@
+h2 {
+  font-weight: bold;
+  color: #212529;
+}
+
+.total-card {
+  max-width: 300px;
+  border-radius: 12px;
+  border: none;
+}
+
+table {
+  background-color: white;
+}
+
+th, td {
+  vertical-align: middle;
+}
+
+button {
+  border-radius: 5px;
+}
+
+h3 {
+  font-weight: 600;
+}

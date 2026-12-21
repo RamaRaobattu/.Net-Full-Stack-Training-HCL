@@ -1,0 +1,27 @@
+h2 {
+  font-weight: bold;
+}
+
+.card {
+  border: none;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card-header {
+  font-weight: bold;
+}
+
+.card-title {
+  color: #0d6efd;
+  margin-bottom: 15px;
+}
+
+p {
+  margin-bottom: 10px;
+}
