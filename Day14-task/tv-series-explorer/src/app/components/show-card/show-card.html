@@ -1,0 +1,27 @@
+<div class="card h-100 shadow-sm">
+
+  <img
+    [src]="show.image?.medium || 'https://placehold.co/210x295'"
+    [alt]="show.name"
+    class="card-img-top"
+  >
+
+  <div class="card-body">
+
+    <h5 class="card-title">{{ show.name }}</h5>
+
+    <p>Language: {{ show.language }}</p>
+
+    <p>Genre: {{ show.genres.join(', ') }}</p>
+
+    <p>Rating: {{ show.rating.average ?? 'N/A' }}</p>
+
+    <a
+      class="btn btn-primary"
+      [routerLink]="['/shows', show.id]"
+    >
+      View Details
+    </a>
+
+  </div>
+</div>

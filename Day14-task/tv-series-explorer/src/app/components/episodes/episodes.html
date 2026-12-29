@@ -1,0 +1,47 @@
+<div class="container py-4">
+
+  <h2 class="text-center">Episodes</h2>
+
+  <a
+    class="btn btn-secondary mb-3"
+    [routerLink]="['/shows', showId]"
+  >
+    Back to Details
+  </a>
+
+  <p *ngIf="loading">Loading episodes...</p>
+
+  <div *ngIf="error" class="alert alert-danger">
+    {{ error }}
+  </div>
+
+  <div class="table-responsive" *ngIf="!loading">
+
+    <table class="table table-bordered table-striped">
+
+      <thead class="table-dark">
+        <tr>
+          <th>Episode</th>
+          <th>Name</th>
+          <th>Season</th>
+          <th>Air Date</th>
+          <th>Runtime</th>
+        </tr>
+      </thead>
+
+      <tbody>
+
+        <tr *ngFor="let episode of episodes">
+
+          <td>{{ episode.number ?? 'N/A' }}</td>
+          <td>{{ episode.name }}</td>
+          <td>{{ episode.season }}</td>
+          <td>{{ episode.airdate || 'N/A' }}</td>
+          <td>{{ episode.runtime ?? 'N/A' }}</td>
+
+        </tr>
+
+      </tbody>
+    </table>
+  </div>
+</div>
