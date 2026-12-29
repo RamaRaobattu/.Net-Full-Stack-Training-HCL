@@ -1,0 +1,76 @@
+<div class="container py-4">
+
+  <div class="page-heading mb-4">
+
+    <h1>
+      <i class="bi bi-hospital me-2"></i>
+      Appointment Dashboard
+    </h1>
+
+    <p>
+      Book, manage and track patient appointments.
+    </p>
+
+  </div>
+
+  <!-- Success Alert -->
+
+  <div class="alert alert-success
+              d-flex justify-content-between
+              align-items-center"
+       *ngIf="successMessage">
+
+    <span>
+      <i class="bi bi-check-circle-fill me-2"></i>
+      {{ successMessage }}
+    </span>
+
+    <button type="button"
+            class="btn-close"
+            (click)="closeAlert()">
+    </button>
+
+  </div>
+
+  <!-- Summary -->
+
+  <app-appointment-summary
+    [appointments]="appointments">
+  </app-appointment-summary>
+
+  <!-- Parent Control Buttons -->
+
+  <div class="d-flex flex-wrap gap-2 my-4">
+
+    <button class="btn btn-outline-danger"
+            (click)="clearAppointmentForm()">
+
+      <i class="bi bi-trash me-1"></i>
+      Clear Appointment Form
+
+    </button>
+
+    <button class="btn btn-outline-primary"
+            (click)="focusPatientName()">
+
+      <i class="bi bi-cursor-text me-1"></i>
+      Focus Patient Name
+
+    </button>
+
+  </div>
+
+  <!-- Booking Form -->
+
+  <app-appointment-form
+    (appointmentBooked)="addAppointment($event)">
+  </app-appointment-form>
+
+  <!-- Appointment List -->
+
+  <app-appointment-list
+    [appointments]="appointments"
+    (appointmentCancelled)="cancelAppointment($event)">
+  </app-appointment-list>
+
+</div>

@@ -1,0 +1,59 @@
+@import "bootstrap/dist/css/bootstrap.min.css";
+@import "bootstrap-icons/font/bootstrap-icons.css";
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f4f8fc;
+  color: #263445;
+}
+
+.btn-primary {
+  background-color: #087f8c;
+  border-color: #087f8c;
+}
+
+.btn-primary:hover {
+  background-color: #066b76;
+  border-color: #066b76;
+}
+
+.btn-primary:disabled {
+  background-color: #087f8c;
+  border-color: #087f8c;
+  opacity: 0.55;
+}
+
+.btn-outline-primary {
+  color: #087f8c;
+  border-color: #087f8c;
+}
+
+.btn-outline-primary:hover {
+  background-color: #087f8c;
+  border-color: #087f8c;
+}
+
+.form-control,
+.form-select {
+  border: 1px solid #cbd5e1;
+}
+
+.form-check-input:checked {
+  background-color: #087f8c;
+  border-color: #087f8c;
+}
+
+@media (max-width: 576px) {
+  h1 {
+    font-size: 26px;
+  }
+
+  h3 {
+    font-size: 21px;
+  }
+}

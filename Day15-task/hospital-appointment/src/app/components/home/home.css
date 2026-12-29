@@ -1,0 +1,69 @@
+.hero-section {
+  background: linear-gradient(135deg, #eaf6ff, #e5f8f4);
+  padding: 65px 0;
+}
+
+.hero-badge {
+  display: inline-block;
+  background: #d0f0e9;
+  color: #087f70;
+  padding: 8px 16px;
+  border-radius: 30px;
+  font-weight: 600;
+}
+
+.hero-title {
+  color: #073b65;
+  font-size: clamp(36px, 5vw, 60px);
+  font-weight: 750;
+  margin: 20px 0;
+}
+
+.hero-description {
+  font-size: 18px;
+  color: #526578;
+  line-height: 1.7;
+}
+
+.booking-btn {
+  border-radius: 10px;
+  padding: 13px 25px;
+  margin-top: 12px;
+}
+
+.hospital-image {
+  width: 100%;
+  height: 360px;
+  object-fit: cover;
+  border-radius: 20px;
+  box-shadow: 0 12px 30px #073b6525;
+}
+
+.section-title {
+  color: #073b65;
+  font-weight: 700;
+}
+
+.feature-card {
+  background: white;
+  border: 1px solid #dce7ee;
+  border-radius: 16px;
+  text-align: center;
+  padding: 28px 20px;
+  height: 100%;
+  box-shadow: 0 4px 15px #00000008;
+}
+
+.feature-card i {
+  font-size: 38px;
+  color: #087f8c;
+}
+
+.feature-card h4 {
+  color: #073b65;
+  margin: 15px 0;
+}
+
+.feature-card p {
+  color: #64748b;
+}

@@ -1,0 +1,15 @@
+.hospital-footer {
+  background: #073b65;
+  color: white;
+  padding: 25px 0;
+  margin-top: 30px;
+}
+
+.hospital-footer h5 {
+  font-weight: 700;
+}
+
+.hospital-footer hr {
+  border-color: #ffffff;
+  opacity: 0.3;
+}

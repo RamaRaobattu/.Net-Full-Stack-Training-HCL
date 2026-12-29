@@ -1,0 +1,21 @@
+.appointment-card {
+  border: 1px solid #dce7ee;
+  border-left: 5px solid #087f8c;
+  border-radius: 14px;
+  margin-bottom: 15px;
+  box-shadow: 0 3px 12px #00000008;
+}
+
+.patient-name {
+  color: #073b65;
+  font-weight: 700;
+}
+
+.card-body {
+  padding: 20px;
+}
+
+.badge {
+  padding: 8px 12px;
+  border-radius: 20px;
+}

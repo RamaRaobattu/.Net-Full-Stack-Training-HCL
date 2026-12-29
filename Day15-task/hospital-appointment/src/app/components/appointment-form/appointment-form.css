@@ -1,0 +1,44 @@
+.form-container {
+  background: white;
+  padding: 28px;
+  border-radius: 18px;
+  border: 1px solid #dce7ee;
+  box-shadow: 0 5px 20px #073b650b;
+}
+
+.form-heading {
+  border-bottom: 1px solid #e2e8f0;
+  padding-bottom: 15px;
+}
+
+.form-heading h3 {
+  color: #073b65;
+  font-weight: 700;
+}
+
+.form-label {
+  font-weight: 600;
+  color: #334155;
+}
+
+.form-control,
+.form-select {
+  border-radius: 8px;
+  min-height: 44px;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #087f8c;
+  box-shadow: 0 0 0 0.2rem #087f8c20;
+}
+
+.validation-error {
+  color: #dc3545;
+  font-size: 13px;
+  margin-top: 5px;
+}
+
+button {
+  border-radius: 8px;
+}

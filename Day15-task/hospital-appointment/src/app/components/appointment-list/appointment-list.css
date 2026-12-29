@@ -1,0 +1,14 @@
+.list-container {
+  margin-top: 30px;
+}
+
+.list-title {
+  color: #073b65;
+  font-weight: 700;
+}
+
+.form-control,
+.form-select {
+  border-radius: 9px;
+  min-height: 44px;
+}

@@ -1,0 +1,20 @@
+.page-heading {
+  background: linear-gradient(120deg, #073b65, #087f8c);
+  color: white;
+  padding: 25px;
+  border-radius: 16px;
+}
+
+.page-heading h1 {
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.page-heading p {
+  margin-bottom: 0;
+  color: #e0f2fe;
+}
+
+button {
+  border-radius: 8px;
+}

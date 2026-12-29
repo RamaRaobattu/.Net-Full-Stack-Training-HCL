@@ -1,0 +1,30 @@
+.hospital-navbar {
+  background: linear-gradient(120deg, #073b65, #087f8c);
+  padding: 15px 0;
+  box-shadow: 0 3px 12px #00000015;
+}
+
+.navbar-brand {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.brand-icon {
+  background: #ffffff25;
+  border-radius: 12px;
+  padding: 5px 12px;
+  font-size: 25px;
+}
+
+.nav-link {
+  color: #e0f2fe;
+  padding: 8px 18px !important;
+  border-radius: 8px;
+  font-weight: 500;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  background: #ffffff25;
+  color: white;
+}
