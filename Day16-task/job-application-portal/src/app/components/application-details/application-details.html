@@ -1,0 +1,99 @@
+<div class="container my-4">
+
+  <div *ngIf="application as app"
+       class="card shadow p-4">
+
+    <h2 class="text-primary">
+      Application Details
+    </h2>
+
+    <h4>Personal Information</h4>
+
+    <p>Name: {{ app.personalInformation.fullName }}</p>
+    <p>Email: {{ app.personalInformation.email }}</p>
+    <p>Phone: {{ app.personalInformation.phone }}</p>
+
+    <p>
+      Date of Birth:
+      {{ app.personalInformation.dob | date:'dd-MM-yyyy' }}
+    </p>
+
+    <p>Gender: {{ app.personalInformation.gender }}</p>
+    <p>Address: {{ app.personalInformation.address }}</p>
+    <p>City: {{ app.personalInformation.city }}</p>
+    <p>PIN Code: {{ app.personalInformation.pinCode }}</p>
+
+    <hr>
+
+    <h4>Educational Information</h4>
+
+    <p>Qualification: {{ app.educationalInformation.qualification }}</p>
+    <p>Specialization: {{ app.educationalInformation.specialization }}</p>
+    <p>College: {{ app.educationalInformation.collegeName }}</p>
+    <p>Year: {{ app.educationalInformation.graduationYear }}</p>
+    <p>Percentage: {{ app.educationalInformation.percentage }}%</p>
+
+    <hr>
+
+    <h4>Professional Information</h4>
+
+    <p>Job Role: {{ app.professionalInformation.jobRole }}</p>
+    <p>Experience Type: {{ app.professionalInformation.experienceType }}</p>
+
+    <p>
+      Experience:
+      {{ app.professionalInformation.yearsOfExperience | experience }}
+    </p>
+
+    <p>Previous Company: {{ app.professionalInformation.previousCompany || 'N/A' }}</p>
+    <p>Notice Period: {{ app.professionalInformation.noticePeriod || 'N/A' }}</p>
+
+    <p>
+      Salary:
+      {{ app.professionalInformation.expectedSalary | currency:'INR' }}
+    </p>
+
+    <p>Location: {{ app.professionalInformation.preferredLocation }}</p>
+
+    <hr>
+
+    <h4>Technical Skills</h4>
+
+    <div *ngFor="let skill of app.skills">
+
+      <span class="badge bg-primary me-2">
+        {{ skill.skillName }}
+      </span>
+
+      {{ skill.proficiency }}
+
+    </div>
+
+    <hr>
+
+    <h4>Project Details</h4>
+
+    <div *ngFor="let project of app.projects"
+         class="border p-3 mb-2">
+
+      <h5>{{ project.title }}</h5>
+
+      <p>Technologies: {{ project.technologies }}</p>
+      <p>Description: {{ project.description }}</p>
+      <p>GitHub: {{ project.github || 'Not provided' }}</p>
+
+    </div>
+
+  </div>
+
+  <div *ngIf="!application"
+       class="alert alert-danger">
+    Application not found.
+  </div>
+
+  <a routerLink="/applications"
+     class="btn btn-secondary mt-3">
+    Back to Applications
+  </a>
+
+</div>

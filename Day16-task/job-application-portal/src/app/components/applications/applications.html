@@ -1,0 +1,94 @@
+<div class="container my-4">
+
+  <h2 class="text-primary">Submitted Applications</h2>
+
+  <div class="row g-3 my-3">
+
+    <div class="col-md-6">
+
+      <input class="form-control"
+             placeholder="Search applicant name"
+             [formControl]="search">
+
+    </div>
+
+    <div class="col-md-6">
+
+      <select class="form-select"
+              [formControl]="role">
+
+        <option value="">All Job Roles</option>
+        <option>Frontend Developer</option>
+        <option>Backend Developer</option>
+        <option>Full Stack Developer</option>
+        <option>Software Tester</option>
+        <option>Data Analyst</option>
+        <option>UI/UX Designer</option>
+
+      </select>
+
+    </div>
+
+  </div>
+
+  <div *ngIf="filteredApplications.length === 0"
+       class="alert alert-warning">
+
+    No Applications Found
+
+  </div>
+
+  <div *ngFor="let app of filteredApplications"
+       class="card shadow p-3 mb-3">
+
+    <h4>{{ app.personalInformation.fullName }}</h4>
+
+    <p>Email: {{ app.personalInformation.email }}</p>
+
+    <p>
+      Qualification:
+      {{ app.educationalInformation.qualification }}
+    </p>
+
+    <p>
+      Job Role:
+      {{ app.professionalInformation.jobRole }}
+    </p>
+
+    <p>
+      Experience:
+      {{ app.professionalInformation.experienceType }}
+    </p>
+
+    <p>
+      Skills:
+      <span *ngFor="let skill of app.skills"
+            class="badge bg-primary me-1">
+
+        {{ skill.skillName }}
+
+      </span>
+    </p>
+
+    <p>
+      Expected Salary:
+      {{ app.professionalInformation.expectedSalary | currency:'INR' }}
+    </p>
+
+    <div class="d-flex gap-2">
+
+      <a class="btn btn-info"
+         [routerLink]="['/applications', app.id]">
+        View Details
+      </a>
+
+      <button class="btn btn-danger"
+              (click)="deleteApplication(app.id)">
+        Delete
+      </button>
+
+    </div>
+
+  </div>
+
+</div>
